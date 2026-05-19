@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\alfilB.png" />
+    <None Remove="Assets\alfilN.png" />
+    <None Remove="Assets\cabB.png" />
+    <None Remove="Assets\cabN.png" />
+    <None Remove="Assets\chessboard.png" />
+    <None Remove="Assets\peonB.png" />
+    <None Remove="Assets\peonN.png" />
+    <None Remove="Assets\reinaB.png" />
+    <None Remove="Assets\reinaN.png" />
+    <None Remove="Assets\reyB.png" />
+    <None Remove="Assets\reyN.png" />
+    <None Remove="Assets\torreB.png" />
+    <None Remove="Assets\torreN.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Logicadeljuego\Logicadeljuego.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\alfilB.png" />
+    <Resource Include="Assets\alfilN.png" />
+    <Resource Include="Assets\cabB.png" />
+    <Resource Include="Assets\cabN.png" />
+    <Resource Include="Assets\chessboard.png" />
+    <Resource Include="Assets\peonB.png" />
+    <Resource Include="Assets\peonN.png" />
+    <Resource Include="Assets\reinaB.png" />
+    <Resource Include="Assets\reinaN.png" />
+    <Resource Include="Assets\reyB.png" />
+    <Resource Include="Assets\reyN.png" />
+    <Resource Include="Assets\torreB.png" />
+    <Resource Include="Assets\torreN.png" />
+  </ItemGroup>
+
+</Project>
